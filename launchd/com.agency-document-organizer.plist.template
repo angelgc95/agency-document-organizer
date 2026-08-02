@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.agency-document-organizer</string>
+
+  <key>WorkingDirectory</key>
+  <string>__SERVICE_DIR__</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>HOME</key>
+    <string>__HOME__</string>
+    <key>PATH</key>
+    <string>__SERVICE_DIR__/.venv/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+    <key>PYTHONPATH</key>
+    <string>__SERVICE_DIR__</string>
+    <key>AGENCY_DOC_BOT_HOME</key>
+    <string>__SERVICE_DIR__</string>
+    <key>AGENCY_DOC_BOT_CONFIG</key>
+    <string>__SERVICE_DIR__/config.toml</string>
+  </dict>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>__SERVICE_DIR__/run_once.sh</string>
+  </array>
+
+  <key>StartInterval</key>
+  <integer>60</integer>
+
+  <key>StandardOutPath</key>
+  <string>__SERVICE_DIR__/logs/agency-document-organizer.out.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>__SERVICE_DIR__/logs/agency-document-organizer.err.log</string>
+</dict>
+</plist>

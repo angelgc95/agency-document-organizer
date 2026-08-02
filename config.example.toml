@@ -1,0 +1,17 @@
+[drive]
+incoming_folder_id = ""
+agent_root_folder_id = ""
+review_folder_id = ""
+
+[openai]
+model = "gpt-5-mini"
+
+[classification]
+confidence_threshold = 0.75
+
+[tracker]
+spreadsheet_id = ""
+sheet_name = "Processed Documents"
+
+[notification]
+recipient_email = ""
