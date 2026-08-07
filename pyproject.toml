@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "agency-doc-bot"
 version = "0.1.0"
@@ -14,6 +18,9 @@ dependencies = [
 
 [project.scripts]
 agency-doc-bot = "agency_doc_bot.cli:main"
+
+[tool.setuptools]
+packages = ["agency_doc_bot"]
 
 [tool.unittest]
 start-dir = "tests"
